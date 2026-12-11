@@ -53,7 +53,9 @@
   .badges a:hover { background: var(--panel); border-color: rgba(255,255,255,.18); color: var(--text); text-decoration: none; }
   .badges img { width: 18px; height: 18px; object-fit: contain; }
   .elsewhere { color: var(--muted); }
-  .elsewhere p { font-size: .98rem; }
+  .elsewhere p, .elsewhere-links { font-size: .98rem; }
+  .elsewhere-links { list-style: none; margin: 0; padding: 0; }
+  .elsewhere-links li { margin: 0 0 6px; }
   footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--dim); font: 400 .82rem/1.5 var(--mono); }
   @media (max-width: 640px) {
     .wrap { padding: 32px 16px 64px; }
@@ -95,10 +97,11 @@
 
   <section>
     <h2 data-pt="🧰 Tech Stack">🧰 Tech Stack</h2>
-    <p data-pt="Ferramentas que uso de verdade, com logos que renderizam.">Tools I actually use, with logos that render.</p>
     <div class="badges" aria-label="Technology icons">
       <a href="https://www.linux.org/" title="Linux"><img src="assets/icons/linux.svg" alt="Linux"><span>Linux</span></a>
       <a href="https://kubernetes.io/" title="Kubernetes"><img src="assets/icons/kubernetes.svg" alt="Kubernetes"><span>Kubernetes</span></a>
+      <a href="https://eks.amazonaws.com/" title="Amazon EKS"><img src="assets/icons/amazon-eks.svg" alt="Amazon EKS"><span>Amazon EKS</span></a>
+      <a href="https://helm.sh/" title="Helm"><img src="assets/icons/helm.svg" alt="Helm"><span>Helm</span></a>
       <a href="https://www.docker.com/" title="Docker"><img src="assets/icons/docker.svg" alt="Docker"><span>Docker</span></a>
       <a href="https://www.terraform.io/" title="Terraform"><img src="assets/icons/terraform.svg" alt="Terraform"><span>Terraform</span></a>
       <a href="https://azure.microsoft.com/" title="Azure"><img src="assets/icons/azure.svg" alt="Azure"><span>Azure</span></a>
@@ -115,9 +118,10 @@
 
   <section class="elsewhere">
     <h2 data-pt="🌐 Por aí">🌐 Elsewhere</h2>
-    <p data-pt="<a href='https://renatobatista.com.br'>Blog</a> (atualizado uma ou duas vezes por ano, rigorosamente em dia :P ) · <a href='https://linkedin.com/in/zenatuz'>LinkedIn</a>">
-      <a href="https://renatobatista.com.br">Blog</a> (updated once or twice a year, right on schedule :P ) · <a href="https://linkedin.com/in/zenatuz">LinkedIn</a>
-    </p>
+    <ul class="elsewhere-links" data-pt="<li><a href='https://renatobatista.com.br'>Blog</a> (atualizado uma ou duas vezes por ano, rigorosamente em dia 😜)</li><li><a href='https://linkedin.com/in/zenatuz'>LinkedIn</a></li>">
+      <li><a href="https://renatobatista.com.br">Blog</a> (updated once or twice a year, right on schedule 😜)</li>
+      <li><a href="https://linkedin.com/in/zenatuz">LinkedIn</a></li>
+    </ul>
   </section>
 
   <footer data-pt="Feito com café e YAML · 2026">Made with coffee and YAML · 2026</footer>
