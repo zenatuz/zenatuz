@@ -39,10 +39,11 @@
 
   /* Header: identity first, technical layer second. No gradient, no centered hero. */
   header { margin-bottom: 40px; }
-  .lang { font: 500 12px/1 var(--mono); color: var(--dim); margin-bottom: 14px; }
-  .lang a { color: var(--link); text-decoration: none; }
-  .lang a:hover { text-decoration: underline; }
-  .lang span { margin: 0 6px; color: var(--dim); }
+  .lang { font: 500 12px/1 var(--mono); color: var(--dim); margin-bottom: 14px; display: flex; align-items: center; gap: 6px; }
+  .lang a, .lang button { color: var(--link); text-decoration: none; font: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+  .lang a:hover, .lang button:hover { text-decoration: underline; }
+  .lang button[aria-pressed="true"] { color: var(--text); text-decoration: underline; }
+  .lang span { color: var(--dim); }
   .tag {
     display: inline-block;
     font: 500 11px/1.4 var(--mono);
@@ -177,18 +178,22 @@
 <div class="wrap">
 
   <header>
-    <p class="lang">English · <a href="https://renatobatista.com.br">Portuguese on my blog</a></p>
-    <span class="tag">Draft</span>
-    <h1>Hi, I'm Renato.</h1>
-    <p class="identity">
+    <p class="lang" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <span>·</span>
+      <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+    </p>
+    <span class="tag" data-pt="RASCUNHO">Draft</span>
+    <h1 data-pt="Oi, eu sou o Renato.">Hi, I'm Renato.</h1>
+    <p class="identity" data-pt="Marido, pai, bebedor de café. Eu costumava jogar RPG e ler muito mais ficção científica. Ainda gosto dos dois, só que agora com menos frequência. Os Países Baixos são casa agora, e eu não pretendo uma quinta mudança.">
       Husband, father, coffee drinker. I used to run RPGs and read a lot more sci-fi. I still like both,
       just not often these days. The Netherlands is home now, and I do not plan on a fifth move.
     </p>
-    <p class="techline">
+    <p class="techline" data-pt="<strong>No trabalho:</strong> 17+ anos construindo plataformas. Azure e AWS, Kubernetes, Terraform, DevSecOps, e muitos anos de plantão.">
       <strong>At work:</strong> 17+ years building platforms. Azure and AWS, Kubernetes, Terraform, DevSecOps,
       and a lot of years on-call.
     </p>
-    <p class="techline"><strong>Tools I use most:</strong></p>
+    <p class="techline" data-pt="<strong>Ferramentas que mais uso:</strong>"><strong>Tools I use most:</strong></p>
     <div class="badges" aria-label="Technology icons">
       <a href="https://www.linux.org/" title="Linux"><img src="assets/icons/linux.svg" alt="Linux"><span>Linux</span></a>
       <a href="https://www.docker.com/" title="Docker"><img src="assets/icons/docker.svg" alt="Docker"><span>Docker</span></a>
@@ -206,98 +211,122 @@
     </div>
   </header>
 
-  <div class="note">
+  <div class="note" data-pt="<strong>Proposta, não é o README atual.</strong> Curto de propósito — não é um clone do LinkedIn. Revise e posso levar as partes aprovadas para <code>zenatuz/zenatuz/README.md</code>.">
     <strong>Proposal, not the live README.</strong> Short on purpose — not a LinkedIn clone.
     Review and I can port the approved parts into <code>zenatuz/zenatuz/README.md</code>.
   </div>
 
   <section class="about">
-    <h2>About</h2>
-    <p>
+    <h2 data-pt="Sobre">About</h2>
+    <p data-pt="Eu sou o Renato. Já morei no Brasil, em Timor-Leste, em Portugal e nos Países Baixos. Gosto daqui.">
       I am Renato. I have lived in Brazil, Timor-Leste, Portugal and the Netherlands. I like it here.
     </p>
-    <p>
+    <p data-pt="Fora do trabalho eu sou marido e pai. Café é um hobby que levo a sério demais. Ainda gosto de jogos e ficção científica, mas agora sobra pouco tempo. Escrevo um post no meu blog uma ou duas vezes por ano.">
       Outside work I am a husband and father. Coffee is a hobby I take too seriously. I still like games and
       sci-fi, but there is not much time for them now. I write a post on my blog once or twice a year.
     </p>
-    <p>
+    <p data-pt="No trabalho eu construo e opero plataformas: Azure e AWS, Kubernetes (AKS, EKS, vanilla), Terraform, e a camada de segurança em volta disso. Gosto de deploys chatos e incidentes curtos.">
       At work I build and run platforms: Azure and AWS, Kubernetes (AKS, EKS, vanilla), Terraform,
       and the security layer around them. I like boring deployments and short incident calls.
     </p>
-    <p class="signals">since 2009 · 17+ years · 4 countries · based in NL</p>
+    <p class="signals" data-pt="desde 2009 · 17+ anos · 4 países · morando nos NL">since 2009 · 17+ years · 4 countries · based in NL</p>
   </section>
 
   <section>
-    <h2>Currently building</h2>
+    <h2 data-pt="Construindo agora">Currently building</h2>
     <div class="builds">
       <div class="build">
-        <h3><a href="https://github.com/zenatuz/homelab-proxmox">Homelab setup</a></h3>
-        <p>Proxmox VE cluster with LXC deployment pipelines, automation and observability.</p>
+        <h3><a href="https://github.com/zenatuz/homelab-proxmox" data-pt="Setup do homelab">Homelab setup</a></h3>
+        <p data-pt="Cluster Proxmox VE com pipelines de deploy em LXC, automação e observabilidade.">Proxmox VE cluster with LXC deployment pipelines, automation and observability.</p>
         <span class="stack">Proxmox VE · Terraform · Ansible · Helm · Prometheus</span>
       </div>
       <div class="build">
-        <h3>Mediastack</h3>
-        <p>Media automation and streaming for the house: VPN-isolated downloads, requests, transcoding with iGPU passthrough, and a clean way to watch.</p>
+        <h3 data-pt="Mediastack">Mediastack</h3>
+        <p data-pt="Automação e streaming de mídia para casa: downloads isolados por VPN, solicitações, transcodificação com passagem de iGPU e uma forma simples de assistir.">Media automation and streaming for the house: VPN-isolated downloads, requests, transcoding with iGPU passthrough, and a clean way to watch.</p>
         <span class="stack">Jellyfin · Sonarr · Radarr · Prowlarr · Jellyseerr · Tdarr · Gluetun</span>
       </div>
       <div class="build">
-        <h3>AI agents &amp; embedded tooling</h3>
-        <p>Hermes, OpenCode and pi agent setups, plus firmware experiments with ESP-IDF and e-paper displays.</p>
+        <h3 data-pt="Agentes de IA e ferramentas embarcadas">AI agents &amp; embedded tooling</h3>
+        <p data-pt="Configurações com Hermes, OpenCode e pi, mais experimentos de firmware com ESP-IDF e telas de papel eletrônico.">Hermes, OpenCode and pi agent setups, plus firmware experiments with ESP-IDF and e-paper displays.</p>
         <span class="stack">Hermes · OpenCode · pi · ESP-IDF · ESP32-S3</span>
       </div>
     </div>
   </section>
 
   <section>
-    <h2>What I actually do</h2>
+    <h2 data-pt="O que eu faço de verdade">What I actually do</h2>
     <ul class="work">
-      <li><b>Platform</b><span>Kubernetes (vanilla, AKS, EKS), cluster upgrades, autoscaling, ingress/RBAC/secrets.</span></li>
-      <li><b>IaC &amp; delivery</b><span>Terraform (4+ years in production), Packer golden images, Ansible, Azure DevOps, GitLab CI.</span></li>
-      <li><b>Security</b><span>CAF landing zones, ISO 27001, SOC 2 Type II, DORA, Trivy / Semgrep / Checkov / Gitleaks.</span></li>
-      <li><b>Operations</b><span>Migrations (on-prem → Azure, AWS → Azure), 14+ years on-call, Prometheus/Grafana/Azure Monitor, blameless incident response and DR.</span></li>
+      <li><b data-pt="Plataforma">Platform</b><span data-pt="Kubernetes (vanilla, AKS, EKS), upgrades de cluster, autoscaling, ingress/RBAC/secrets.">Kubernetes (vanilla, AKS, EKS), cluster upgrades, autoscaling, ingress/RBAC/secrets.</span></li>
+      <li><b data-pt="IaC &amp; entrega">IaC &amp; delivery</b><span data-pt="Terraform (4+ anos em produção), imagens golden com Packer, Ansible, Azure DevOps, GitLab CI.">Terraform (4+ years in production), Packer golden images, Ansible, Azure DevOps, GitLab CI.</span></li>
+      <li><b data-pt="Segurança">Security</b><span data-pt="CAF landing zones, ISO 27001, SOC 2 Type II, DORA, Trivy / Semgrep / Checkov / Gitleaks.">CAF landing zones, ISO 27001, SOC 2 Type II, DORA, Trivy / Semgrep / Checkov / Gitleaks.</span></li>
+      <li><b data-pt="Operações">Operations</b><span data-pt="Migrações (on-prem → Azure, AWS → Azure), 14+ anos de plantão, Prometheus/Grafana/Azure Monitor, resposta a incidentes sem culpados e DR.">Migrations (on-prem → Azure, AWS → Azure), 14+ years on-call, Prometheus/Grafana/Azure Monitor, blameless incident response and DR.</span></li>
     </ul>
   </section>
 
   <section class="elsewhere">
-    <h2>Elsewhere</h2>
-    <p>
-      <a href="https://renatobatista.com.br">Blog</a> ·
-      <a href="https://linkedin.com/in/zenatuz">LinkedIn</a> ·
-      <a href="https://instagram.com/zenatuz">Instagram</a> ·
-      <a href="https://steamcommunity.com/id/zenatuz/">Steam</a>
-    </p>
+    <h2 data-pt="Em outros lugares">Elsewhere</h2>
+    <p><a href="https://renatobatista.com.br">Blog</a> · <a href="https://linkedin.com/in/zenatuz">LinkedIn</a> · <a href="https://instagram.com/zenatuz">Instagram</a> · <a href="https://steamcommunity.com/id/zenatuz/">Steam</a></p>
   </section>
 
   <section>
-    <h2>Proposed changes to the live README</h2>
+    <h2 data-pt="Mudanças propostas para o README">Proposed changes to the live README</h2>
     <div class="diff">
       <div class="old">
-        <h3>Fix / remove</h3>
+        <h3 data-pt="Corrigir / remover">Fix / remove</h3>
         <ul>
-          <li>Typo “The Nethelands”; “2021, decided” → “I decided”.</li>
-          <li>AWS badge uses the Azure logo.</li>
-          <li>Stale “What am I learning?” (Terraform/AWS/K8s from 2017–21).</li>
-          <li>Photo and stats cards commented out — enable or drop.</li>
-          <li>Default GitHub template text at the top of the file.</li>
-          <li><code>actions/checkout@v2</code> and blog action at <code>@master</code>.</li>
+          <li data-pt="Erro de digitação “The Nethelands”; “2021, decided” → “I decided”.">Typo “The Nethelands”; “2021, decided” → “I decided”.</li>
+          <li data-pt="Badge da AWS usa o logo do Azure.">AWS badge uses the Azure logo.</li>
+          <li data-pt="“What am I learning?” desatualizado (Terraform/AWS/K8s de 2017–21).">Stale “What am I learning?” (Terraform/AWS/K8s from 2017–21).</li>
+          <li data-pt="Foto e cards de estatísticas comentados — ativar ou remover.">Photo and stats cards commented out — enable or drop.</li>
+          <li data-pt="Texto padrão de template do GitHub no topo do arquivo.">Default GitHub template text at the top of the file.</li>
+          <li data-pt="<code>actions/checkout@v2</code> e blog action em <code>@master</code>."><code>actions/checkout@v2</code> and blog action at <code>@master</code>.</li>
         </ul>
       </div>
       <div class="new">
-        <h3>Add / update</h3>
+        <h3 data-pt="Adicionar / atualizar">Add / update</h3>
         <ul>
-          <li>Intro with personal life first, tech layer after.</li>
-          <li>“Currently building” with real 2026 projects: homelab + mediastack.</li>
-          <li>Technology icons with correct logos and grouped badges.</li>
-          <li>Repo <code>zenatuz</code> description and homepage (both empty today).</li>
-          <li>Workflow: checkout v4, pinned action, explicit <code>permissions</code>.</li>
+          <li data-pt="Intro com vida pessoal primeiro, camada técnica depois.">Intro with personal life first, tech layer after.</li>
+          <li data-pt="“Currently building” com projetos reais de 2026: homelab + mediastack.">“Currently building” with real 2026 projects: homelab + mediastack.</li>
+          <li data-pt="Ícones de tecnologia com logos corretos e badges agrupados.">Technology icons with correct logos and grouped badges.</li>
+          <li data-pt="Descrição e homepage do repo <code>zenatuz</code> (hoje vazias).">Repo <code>zenatuz</code> description and homepage (both empty today).</li>
+          <li data-pt="Workflow: checkout v4, action fixada e <code>permissions</code> explícitas.">Workflow: checkout v4, pinned action, explicit <code>permissions</code>.</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <footer>
+  <footer data-pt="Branch de rascunho <code>profile-refresh-2026</code> · atualizado em 2026-12-11 · não integrado à <code>master</code>.">
     Draft branch <code>profile-refresh-2026</code> · updated 2026-12-11 · not merged into <code>master</code>.
   </footer>
 </div>
+
+<script>
+  (function () {
+    var nodes = [].slice.call(document.querySelectorAll('[data-pt]'));
+    var buttons = [].slice.call(document.querySelectorAll('.lang button[data-lang]'));
+    var stored = null;
+    try { stored = localStorage.getItem('zenatuz-profile-lang'); } catch (e) {}
+    if (stored !== 'pt') stored = 'en';
+
+    nodes.forEach(function (el) { el._en = el.innerHTML; });
+
+    function setLang(lang) {
+      nodes.forEach(function (el) {
+        if (lang === 'pt') el.innerHTML = el.getAttribute('data-pt');
+        else el.innerHTML = el._en;
+      });
+      buttons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
+      });
+      document.documentElement.lang = lang;
+      try { localStorage.setItem('zenatuz-profile-lang', lang); } catch (e) {}
+    }
+
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+    });
+    setLang(stored);
+  })();
+</script>
 </body>
 </html>
