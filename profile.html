@@ -5,177 +5,281 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Renato Batista — profile refresh (draft 2026)</title>
 <meta name="description" content="Draft of a refreshed GitHub profile page for Renato Batista (zenatuz).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0d1117;
-    --panel: #161b22;
-    --border: #30363d;
-    --text: #e6edf3;
-    --muted: #9198a1;
+    --bg: #08090a;
+    --panel: #101113;
+    --panel-2: #17181b;
+    --border: rgba(255,255,255,.08);
+    --border-subtle: rgba(255,255,255,.05);
+    --text: #f7f8f8;
+    --muted: #a7abb3;
+    --dim: #7e838c;
     --accent: #7ee787;
     --accent-dim: #2ea043;
-    --link: #58a6ff;
+    --link: #8b9bff;
     --warn: #d29922;
+    --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
   body {
     margin: 0;
     background: var(--bg);
     color: var(--text);
-    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: 'cv01', 'ss03';
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
   }
-  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 20px 96px; }
-  .banner {
-    background: linear-gradient(135deg, #161b22 0%, #1f2a37 55%, #12351f 100%);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: 32px;
-    margin-bottom: 28px;
-  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 56px 20px 96px; }
+
+  /* Header: identity first, technical layer second. No gradient, no centered hero. */
+  header { margin-bottom: 40px; }
   .tag {
     display: inline-block;
-    font-size: 12px;
-    letter-spacing: .08em;
+    font: 500 11px/1.4 var(--mono);
+    letter-spacing: .1em;
     text-transform: uppercase;
     color: var(--accent);
     border: 1px solid var(--accent-dim);
     border-radius: 999px;
     padding: 3px 10px;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
   }
-  h1 { margin: 0 0 4px; font-size: 2.2rem; line-height: 1.2; }
-  h2 { margin-top: 42px; font-size: 1.35rem; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-  h3 { margin-top: 24px; font-size: 1.05rem; color: var(--accent); }
-  p { margin: 12px 0; }
-  .lead { color: var(--muted); font-size: 1.1rem; margin-top: 0; }
-  a { color: var(--link); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 20px; }
-  .badges img { height: 20px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 18px; }
-  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 18px; }
-  .card strong { display: block; margin-bottom: 6px; }
-  .card span { color: var(--muted); font-size: .92rem; }
+  h1 {
+    margin: 0 0 8px;
+    font-size: clamp(2rem, 5vw, 3rem);
+    line-height: 1.05;
+    font-weight: 600;
+    letter-spacing: -.04em;
+  }
+  .identity { color: var(--muted); font-size: 1.08rem; margin: 0 0 24px; max-width: 68ch; }
+  .identity strong { color: var(--text); font-weight: 500; }
+  .techline {
+    margin: 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-subtle);
+    color: var(--muted);
+    font-size: .98rem;
+  }
+  .techline strong { color: var(--text); font-weight: 500; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+  .badges img { height: 20px; border-radius: 3px; }
+  .badges a { display: inline-flex; min-height: 20px; }
+
   .note {
-    border-left: 3px solid var(--warn);
-    background: #2b2413;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
     padding: 12px 16px;
-    border-radius: 0 8px 8px 0;
-    margin: 16px 0;
+    color: var(--muted);
+    font-size: .9rem;
+    margin: 0 0 36px;
   }
-  .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
-  .diff > div { border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
-  .diff .old { background: #241616; }
-  .diff .new { background: #14241a; }
-  .diff h4 { margin: 0 0 10px; font-size: .9rem; text-transform: uppercase; letter-spacing: .06em; }
-  ul { padding-left: 22px; }
-  li { margin: 6px 0; }
-  code { background: #1f2630; border-radius: 4px; padding: 2px 5px; font-size: .9em; }
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }
-  @media (max-width: 600px) {
-    .banner { padding: 22px; }
-    h1 { font-size: 1.7rem; }
+  .note strong { color: var(--text); font-weight: 500; }
+
+  section { margin-top: 40px; }
+  h2 {
+    margin: 0 0 16px;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: -.02em;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  p { margin: 0 0 14px; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 2px; }
+
+  /* Different section compositions: narrative / list / cards. No repeated tile grid. */
+  .about { max-width: 70ch; }
+  .about .signals { color: var(--dim); font: 400 .85rem/1.5 var(--mono); margin-top: 20px; }
+
+  .work { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--border); }
+  .work li {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 16px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .work b { font-weight: 500; font-size: .93rem; }
+  .work span { color: var(--muted); font-size: .95rem; }
+
+  .builds { display: grid; gap: 10px; }
+  .build {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+  .build:hover { background: var(--panel-2); }
+  .build h3 { margin: 0 0 4px; font-size: 1rem; font-weight: 600; letter-spacing: -.01em; }
+  .build h3 a { color: var(--text); }
+  .build h3 a:hover { color: var(--link); }
+  .build p { margin: 0; color: var(--muted); font-size: .93rem; }
+  .build .stack {
+    display: block;
+    margin-top: 8px;
+    color: var(--dim);
+    font: 400 .78rem/1.5 var(--mono);
+  }
+
+  .elsewhere { color: var(--muted); }
+  .elsewhere a { display: inline-block; margin-right: 6px; }
+
+  .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .diff > div { border: 1px solid var(--border); border-radius: 8px; padding: 16px 18px; }
+  .diff .old { background: #1a1213; }
+  .diff .new { background: #101a13; }
+  .diff h3 { margin: 0 0 10px; font: 500 11px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--dim); }
+  .diff ul { margin: 0; padding-left: 18px; }
+  .diff li { color: var(--muted); font-size: .88rem; margin: 5px 0; }
+  code { font-family: var(--mono); background: var(--panel-2); border: 1px solid var(--border-subtle); border-radius: 4px; padding: 1px 5px; font-size: .85em; }
+
+  footer {
+    margin-top: 56px; padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--dim); font: 400 .82rem/1.5 var(--mono);
+  }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 32px 16px 64px; }
+    .work li { grid-template-columns: 1fr; gap: 2px; }
     .diff { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { scroll-behavior: auto !important; transition: none !important; }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <div class="banner">
+  <header>
     <span class="tag">Draft — for review</span>
-    <h1>Hi, I'm Renato 👋</h1>
-    <p class="lead">Senior Cloud &amp; DevOps Engineer — 17+ years building and running infrastructure, currently in Amsterdam, NL.</p>
-    <div class="badges">
-      <img src="https://img.shields.io/badge/Cloud-Azure%20%7C%20AWS-blue?logo=cloud" alt="Cloud: Azure and AWS">
-      <img src="https://img.shields.io/badge/Kubernetes-AKS%20%7C%20EKS%20%7C%20Vanilla-blue?logo=kubernetes" alt="Kubernetes: AKS, EKS, vanilla">
-      <img src="https://img.shields.io/badge/IaC-Terraform-blue?logo=terraform" alt="IaC: Terraform">
-      <img src="https://img.shields.io/badge/DevSecOps-Trivy%20%7C%20Semgrep%20%7C%20Checkov-blue?logo=security" alt="DevSecOps tooling">
+    <h1>Olá, eu sou o Renato 👋</h1>
+    <p class="identity">
+      Marido, pai, café, RPG, games e livros de ficção. Morei em alguns países diferentes e hoje estou na Holanda —
+      sem planos de me mudar. <strong>Amsterdam é casa agora.</strong>
+    </p>
+    <p class="techline">
+      <strong>Na tech:</strong> cloud &amp; platform engineering há 17+ anos — Azure + AWS, Kubernetes, Terraform,
+      DevSecOps e muitos anos de on-call.
+    </p>
+    <div class="badges" aria-label="Technology icons">
+      <a href="https://www.linux.org/" title="Linux"><img src="https://img.shields.io/badge/OS-Linux-blue?logo=linux&amp;logoColor=white" alt="Linux"></a>
+      <a href="https://www.docker.com/" title="Docker"><img src="https://img.shields.io/badge/Containers-Docker-blue?logo=docker&amp;logoColor=white" alt="Docker"></a>
+      <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://img.shields.io/badge/Orchestrator-Kubernetes-blue?logo=kubernetes&amp;logoColor=white" alt="Kubernetes"></a>
+      <a href="https://aws.amazon.com/" title="AWS"><img src="https://img.shields.io/badge/Cloud-AWS-blue?logo=amazonaws&amp;logoColor=white" alt="AWS"></a>
+      <a href="https://azure.microsoft.com/" title="Azure"><img src="https://img.shields.io/badge/Cloud-Azure-blue?logo=microsoftazure&amp;logoColor=white" alt="Azure"></a>
+      <a href="https://www.terraform.io/" title="Terraform"><img src="https://img.shields.io/badge/IaC-Terraform-blue?logo=terraform&amp;logoColor=white" alt="Terraform"></a>
+      <a href="https://www.ansible.com/" title="Ansible"><img src="https://img.shields.io/badge/IaC-Ansible-blue?logo=ansible&amp;logoColor=white" alt="Ansible"></a>
+      <a href="https://www.gitlab.com/" title="GitLab CI"><img src="https://img.shields.io/badge/CI%2FCD-GitLab-blue?logo=gitlab&amp;logoColor=white" alt="GitLab CI"></a>
+      <a href="https://www.python.org/" title="Python"><img src="https://img.shields.io/badge/Scripting-Python-blue?logo=python&amp;logoColor=white" alt="Python"></a>
+      <a href="https://www.shellscript.sh/" title="Bash"><img src="https://img.shields.io/badge/Scripting-Bash-blue?logo=gnu&amp;logoColor=white" alt="Bash"></a>
+      <a href="https://prometheus.io/" title="Prometheus"><img src="https://img.shields.io/badge/Observability-Prometheus-blue?logo=prometheus&amp;logoColor=white" alt="Prometheus"></a>
+      <a href="https://grafana.com/" title="Grafana"><img src="https://img.shields.io/badge/Observability-Grafana-blue?logo=grafana&amp;logoColor=white" alt="Grafana"></a>
     </div>
-  </div>
+  </header>
 
   <div class="note">
-    <strong>This is a proposal, not the live README.</strong> It is a short, curated version informed by
-    <a href="https://github.com/zenatuz/cv">the local CV project</a> — deliberately not a LinkedIn clone.
-    Review it, then I can port the approved parts into <code>zenatuz/zenatuz/README.md</code>.
+    <strong>Proposal, not the live README.</strong> Short on purpose — not a LinkedIn clone.
+    Review and I can port the approved parts into <code>zenatuz/zenatuz/README.md</code>.
   </div>
 
-  <h2>About</h2>
-  <p>
-    I work with IT infrastructure since 2009 — government, TV, industry, retail and fintech, in Brazil and abroad.
-    In 2014 I spent a period in Timor-Leste on a United Nations mission; in 2017 I focused on DevOps and platform work;
-    since 2021 I've lived in Portugal and, from 2024, in the Netherlands.
-  </p>
-  <p>
-    These days I'm mostly into multi-cloud platform engineering (Azure + AWS), Kubernetes, Terraform, DevSecOps and
-    incident reliability — plus a fairly active homelab and small side projects around AI agents and embedded firmware.
-    Off the keyboard: coffee, photography, RPGs, sci-fi/fantasy and games. ☕📷🎲
-  </p>
+  <section class="about">
+    <h2>About</h2>
+    <p>
+      I am Renato. I have lived in Brazil, Timor-Leste, Portugal and now the Netherlands — four countries,
+      one family, and no plans for a fifth move. The Netherlands is where we put down roots.
+    </p>
+    <p>
+      Outside work I am a husband and father. Coffee is serious business, RPG tables are where I disappear on
+      weekends, and I have a soft spot for games, sci-fi and fantasy books. I also write occasionally on my blog.
+    </p>
+    <p>
+      Work-wise, I build and run platforms: Azure and AWS, Kubernetes (vanilla, AKS, EKS, OpenShift), Terraform,
+      and the security/compliance layer around them. I like reliable systems and calm incident rooms.
+    </p>
+    <p class="signals">since 2009 · 17+ years · 4 countries · based in NL</p>
+  </section>
 
-  <h2>Currently building</h2>
-  <div class="grid">
-    <div class="card">
-      <strong><a href="https://github.com/zenatuz/homelab-proxmox">homelab-proxmox</a></strong>
-      <span>Proxmox VE automation: LXC deployment pipelines, Terraform/Ansible/Helm.</span>
+  <section>
+    <h2>Currently building</h2>
+    <div class="builds">
+      <div class="build">
+        <h3><a href="https://github.com/zenatuz/homelab-proxmox">Homelab setup</a></h3>
+        <p>Proxmox VE cluster with LXC deployment pipelines, automation and observability.</p>
+        <span class="stack">Proxmox VE · Terraform · Ansible · Helm · Prometheus</span>
+      </div>
+      <div class="build">
+        <h3>Mediastack</h3>
+        <p>Media automation and streaming for the house: VPN-isolated downloads, requests, transcoding with iGPU passthrough, and a clean way to watch.</p>
+        <span class="stack">Jellyfin · Sonarr · Radarr · Prowlarr · Jellyseerr · Tdarr · Gluetun</span>
+      </div>
+      <div class="build">
+        <h3>AI agents &amp; embedded tooling</h3>
+        <p>Hermes Agent / OpenCode setups, plus firmware experiments with ESP-IDF and e-paper displays.</p>
+        <span class="stack">Hermes · OpenCode · ESP-IDF · ESP32-S3</span>
+      </div>
     </div>
-    <div class="card">
-      <strong><a href="https://github.com/zenatuz/nogrammerly">nogrammerly</a></strong>
-      <span>On-device writing assistant for Mac/Windows — Swift, Apple Intelligence and Phi Silica.</span>
-    </div>
-    <div class="card">
-      <strong><a href="https://github.com/zenatuz/tailchrome">tailchrome</a></strong>
-      <span>Tailscale browser extension for Chrome and Firefox, published in the Chrome Web Store.</span>
-    </div>
-    <div class="card">
-      <strong>AI agents &amp; tooling</strong>
-      <span>Hermes Agent / OpenCode setups, plus firmware experiments (ESP-IDF, e-paper voice recorder).</span>
-    </div>
-  </div>
+  </section>
 
-  <h2>What I actually do</h2>
-  <ul>
-    <li><strong>Platform:</strong> Kubernetes (vanilla, AKS, EKS, OpenShift), cluster upgrades, autoscaling, ingress/RBAC/secrets.</li>
-    <li><strong>IaC &amp; delivery:</strong> Terraform (4+ years in production), Packer golden images, Ansible, Azure DevOps, GitLab CI.</li>
-    <li><strong>Security &amp; compliance:</strong> CAF landing zones, ISO 27001, SOC 2 Type II, DORA, Trivy / Semgrep / Checkov / Gitleaks.</li>
-    <li><strong>Operations:</strong> migrations (on-prem → Azure, AWS → Azure), 14+ years on-call, Prometheus/Grafana/Azure Monitor, blameless incident response and DR.</li>
-  </ul>
+  <section>
+    <h2>What I actually do</h2>
+    <ul class="work">
+      <li><b>Platform</b><span>Kubernetes (vanilla, AKS, EKS, OpenShift), cluster upgrades, autoscaling, ingress/RBAC/secrets.</span></li>
+      <li><b>IaC &amp; delivery</b><span>Terraform (4+ years in production), Packer golden images, Ansible, Azure DevOps, GitLab CI.</span></li>
+      <li><b>Security</b><span>CAF landing zones, ISO 27001, SOC 2 Type II, DORA, Trivy / Semgrep / Checkov / Gitleaks.</span></li>
+      <li><b>Operations</b><span>Migrations (on-prem → Azure, AWS → Azure), 14+ years on-call, Prometheus/Grafana/Azure Monitor, blameless incident response and DR.</span></li>
+    </ul>
+  </section>
 
-  <h2>Elsewhere</h2>
-  <p>
-    <a href="https://renatobatista.com.br">Blog</a> ·
-    <a href="https://linkedin.com/in/zenatuz">LinkedIn</a> ·
-    <a href="https://instagram.com/zenatuz">Instagram</a> ·
-    <a href="https://steamcommunity.com/id/zenatuz/">Steam</a>
-  </p>
+  <section class="elsewhere">
+    <h2>Elsewhere</h2>
+    <p>
+      <a href="https://renatobatista.com.br">Blog</a> ·
+      <a href="https://linkedin.com/in/zenatuz">LinkedIn</a> ·
+      <a href="https://instagram.com/zenatuz">Instagram</a> ·
+      <a href="https://steamcommunity.com/id/zenatuz/">Steam</a>
+    </p>
+  </section>
 
-  <h2>Proposed changes to the live README</h2>
-  <div class="diff">
-    <div class="old">
-      <h4>Fix / remove</h4>
-      <ul>
-        <li>Typo “The Nethelands”; “2021, decided” → “I decided”.</li>
-        <li>AWS badge uses the Azure logo.</li>
-        <li>Stale “What am I learning?” (Terraform/AWS/K8s from 2017–21).</li>
-        <li>Foto e cards de stats comentados — ativar ou remover.</li>
-        <li>Template padrão do GitHub no topo do arquivo.</li>
-        <li><code>actions/checkout@v2</code> e action do blog em <code>@master</code>.</li>
-      </ul>
+  <section>
+    <h2>Proposed changes to the live README</h2>
+    <div class="diff">
+      <div class="old">
+        <h3>Fix / remove</h3>
+        <ul>
+          <li>Typo “The Nethelands”; “2021, decided” → “I decided”.</li>
+          <li>AWS badge uses the Azure logo.</li>
+          <li>Stale “What am I learning?” (Terraform/AWS/K8s from 2017–21).</li>
+          <li>Photo and stats cards commented out — enable or drop.</li>
+          <li>Default GitHub template text at the top of the file.</li>
+          <li><code>actions/checkout@v2</code> and blog action at <code>@master</code>.</li>
+        </ul>
+      </div>
+      <div class="new">
+        <h3>Add / update</h3>
+        <ul>
+          <li>Intro with personal life first, tech layer after.</li>
+          <li>“Currently building” with real 2026 projects: homelab + mediastack.</li>
+          <li>Technology icons with correct logos and grouped badges.</li>
+          <li>Repo <code>zenatuz</code> description and homepage (both empty today).</li>
+          <li>Workflow: checkout v4, pinned action, explicit <code>permissions</code>.</li>
+        </ul>
+      </div>
     </div>
-    <div class="new">
-      <h4>Add / update</h4>
-      <ul>
-        <li>“Currently building” com projetos reais de 2026.</li>
-        <li>Headline e foco profissional na bio do perfil.</li>
-        <li>Descrição/homepage do repo <code>zenatuz</code> (hoje vazias).</li>
-        <li>Badges agrupados e com estilo válido.</li>
-        <li>Workflow: checkout v4, action pinada, <code>permissions</code> explícitas.</li>
-      </ul>
-    </div>
-  </div>
+  </section>
 
   <footer>
-    Draft branch <code>profile-refresh-2026</code> · generated 2026-12-11 · not merged into <code>master</code>.
+    Draft branch <code>profile-refresh-2026</code> · updated 2026-12-11 · not merged into <code>master</code>.
   </footer>
 </div>
 </body>
