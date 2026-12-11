@@ -30,7 +30,13 @@
   .lang button:hover { text-decoration: underline; }
   .lang button[aria-pressed="true"] { color: var(--text); text-decoration: underline; }
   .lang span { color: var(--dim); }
-  h1 { margin: 0 0 12px; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.05; font-weight: 600; letter-spacing: -.04em; }
+  .hero { display: flex; align-items: center; gap: 24px; margin: 0 0 12px; }
+  .hero img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex: 0 0 auto; border: 1px solid var(--border); }
+  h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.05; font-weight: 600; letter-spacing: -.04em; }
+  @media (max-width: 640px) {
+    .hero { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .hero img { width: 72px; height: 72px; }
+  }
   .identity { color: var(--muted); font-size: 1.08rem; margin: 0 0 16px; max-width: 74ch; }
   .identity strong { color: var(--text); font-weight: 500; }
   .intro { color: var(--muted); max-width: 74ch; margin: 0 0 14px; }
@@ -73,7 +79,10 @@
       <span>·</span>
       <button type="button" data-lang="pt" aria-pressed="false">🇧🇷 Português</button>
     </p>
-    <h1 data-pt="👋 E aí, eu sou o Renato">👋 Hey, I'm Renato</h1>
+    <div class="hero">
+      <img src="assets/avatar.webp" alt="Renato Batista" width="96" height="96">
+      <h1 data-pt="👋 E aí, eu sou o Renato">👋 Hey, I'm Renato</h1>
+    </div>
     <p class="identity" data-pt="Engenheiro de Plataforma brasileiro morando na Holanda. Marido, pai e <em>heavy user</em> de um bom café.">
       Brazilian Platform Engineer living in the Netherlands. Husband, father, and a heavy user of good coffee.
     </p>
