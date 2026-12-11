@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Renato Batista — Platform Engineer</title>
-<meta name="description" content="Renato Batista is a Brazilian platform engineer living in the Netherlands. Cloud platforms, infrastructure as code, and a homelab that never quite finishes itself.">
+<title>Renato Batista — Cloud & DevOps Engineer</title>
+<meta name="description" content="Renato Batista is a Brazilian cloud & DevOps engineer living in the Netherlands. Cloud platforms, infrastructure as code, and a homelab that never quite finishes itself.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -26,7 +26,8 @@
   .wrap { max-width: 960px; margin: 0 auto; padding: 56px 20px 96px; }
   header { margin-bottom: 40px; }
   .lang { font: 500 12px/1 var(--mono); color: var(--dim); margin-bottom: 20px; display: flex; align-items: center; gap: 6px; }
-  .lang button { color: var(--link); font: inherit; cursor: pointer; background: none; border: 0; padding: 0; }
+  .lang button { color: var(--link); font: inherit; cursor: pointer; background: none; border: 0; padding: 0; display: inline-flex; align-items: center; gap: 5px; }
+  .lang button img { width: 16px; height: 12px; object-fit: cover; border-radius: 2px; }
   .lang button:hover { text-decoration: underline; }
   .lang button[aria-pressed="true"] { color: var(--text); text-decoration: underline; }
   .lang span { color: var(--dim); }
@@ -75,16 +76,16 @@
 
   <header>
     <p class="lang" aria-label="Language">
-      <button type="button" data-lang="en" aria-pressed="true">🇬🇧 English</button>
+      <button type="button" data-lang="en" aria-pressed="true"><img src="assets/icons/flag-gb.svg" alt="">English</button>
       <span>·</span>
-      <button type="button" data-lang="pt" aria-pressed="false">🇧🇷 Português</button>
+      <button type="button" data-lang="pt" aria-pressed="false"><img src="assets/icons/flag-br.svg" alt="">Português</button>
     </p>
     <div class="hero">
       <img src="assets/avatar.webp" alt="Renato Batista" width="96" height="96">
       <h1 data-pt="👋 E aí, eu sou o Renato">👋 Hey, I'm Renato</h1>
     </div>
-    <p class="identity" data-pt="Engenheiro de Plataforma brasileiro morando na Holanda. Marido, pai e <em>heavy user</em> de um bom café.">
-      Brazilian Platform Engineer living in the Netherlands. Husband, father, and a heavy user of good coffee.
+    <p class="identity" data-pt="Engenheiro de Cloud e DevOps brasileiro morando na Holanda. Marido, pai e <em>heavy user</em> de um bom café.">
+      Brazilian Cloud & DevOps Engineer living in the Netherlands. Husband, father, and a heavy user of good coffee.
     </p>
     <p class="intro" data-pt="Construo plataformas em nuvem, automatizo infraestrutura e gasto minhas madrugadas mexendo no meu homelab. Depois de morar no Brasil, Timor-Leste e Portugal, finalmente ancorei na Holanda. Sem planos para uma quinta mudança (empacotar caixas é pior do que migrar monolito legado — e custa uma fortuna).">
       I build cloud platforms, automate infrastructure, and spend my late nights tweaking my homelab. After living in Brazil, Timor-Leste, and Portugal, I finally dropped anchor in the Netherlands. No plans for a fifth move (packing boxes is worse than migrating legacy monoliths — and far more expensive).
@@ -120,6 +121,7 @@
       <a href="https://www.gitlab.com/" title="GitLab CI"><img src="assets/icons/gitlab.svg" alt="GitLab CI"><span>GitLab CI</span></a>
       <a href="https://www.python.org/" title="Python"><img src="assets/icons/python.svg" alt="Python"><span>Python</span></a>
       <a href="https://www.zsh.org/" title="Zsh"><img src="assets/icons/zsh.svg" alt="Zsh"><span>Zsh</span></a>
+      <a href="https://starship.rs/" title="Starship"><img src="assets/icons/starship.svg" alt="Starship"><span>Starship</span></a>
       <a href="https://prometheus.io/" title="Prometheus"><img src="assets/icons/prometheus.svg" alt="Prometheus"><span>Prometheus</span></a>
       <a href="https://grafana.com/" title="Grafana"><img src="assets/icons/grafana.svg" alt="Grafana"><span>Grafana</span></a>
     </div>
