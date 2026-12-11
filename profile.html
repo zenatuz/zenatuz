@@ -67,9 +67,20 @@
     font-size: .98rem;
   }
   .techline strong { color: var(--text); font-weight: 500; }
-  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
-  .badges img { height: 20px; border-radius: 3px; }
-  .badges a { display: inline-flex; min-height: 20px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .badges a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--muted);
+    font: 500 12px/1 var(--mono);
+    transition: background .15s ease, border-color .15s ease;
+  }
+  .badges a:hover { background: var(--panel); border-color: rgba(255,255,255,.18); color: var(--text); text-decoration: none; }
+  .badges img { width: 18px; height: 18px; object-fit: contain; }
 
   .note {
     background: var(--panel);
@@ -162,29 +173,30 @@
 <div class="wrap">
 
   <header>
-    <span class="tag">Draft — for review</span>
-    <h1>Olá, eu sou o Renato 👋</h1>
+    <span class="tag">Draft</span>
+    <h1>Hi, I'm Renato.</h1>
     <p class="identity">
-      Marido, pai, café, RPG, games e livros de ficção. Morei em alguns países diferentes e hoje estou na Holanda —
-      sem planos de me mudar. <strong>Amsterdam é casa agora.</strong>
+      Husband, father, coffee drinker. I play RPGs on weekends and read too much sci-fi. Amsterdam is home now,
+      and I do not plan on a fifth move.
     </p>
     <p class="techline">
-      <strong>Na tech:</strong> cloud &amp; platform engineering há 17+ anos — Azure + AWS, Kubernetes, Terraform,
-      DevSecOps e muitos anos de on-call.
+      <strong>At work:</strong> 17+ years building platforms. Azure and AWS, Kubernetes, Terraform, DevSecOps,
+      and a lot of years on-call.
     </p>
+    <p class="techline"><strong>Tools I use most:</strong></p>
     <div class="badges" aria-label="Technology icons">
-      <a href="https://www.linux.org/" title="Linux"><img src="https://img.shields.io/badge/OS-Linux-blue?logo=linux&amp;logoColor=white" alt="Linux"></a>
-      <a href="https://www.docker.com/" title="Docker"><img src="https://img.shields.io/badge/Containers-Docker-blue?logo=docker&amp;logoColor=white" alt="Docker"></a>
-      <a href="https://kubernetes.io/" title="Kubernetes"><img src="https://img.shields.io/badge/Orchestrator-Kubernetes-blue?logo=kubernetes&amp;logoColor=white" alt="Kubernetes"></a>
-      <a href="https://aws.amazon.com/" title="AWS"><img src="https://img.shields.io/badge/Cloud-AWS-blue?logo=amazonaws&amp;logoColor=white" alt="AWS"></a>
-      <a href="https://azure.microsoft.com/" title="Azure"><img src="https://img.shields.io/badge/Cloud-Azure-blue?logo=microsoftazure&amp;logoColor=white" alt="Azure"></a>
-      <a href="https://www.terraform.io/" title="Terraform"><img src="https://img.shields.io/badge/IaC-Terraform-blue?logo=terraform&amp;logoColor=white" alt="Terraform"></a>
-      <a href="https://www.ansible.com/" title="Ansible"><img src="https://img.shields.io/badge/IaC-Ansible-blue?logo=ansible&amp;logoColor=white" alt="Ansible"></a>
-      <a href="https://www.gitlab.com/" title="GitLab CI"><img src="https://img.shields.io/badge/CI%2FCD-GitLab-blue?logo=gitlab&amp;logoColor=white" alt="GitLab CI"></a>
-      <a href="https://www.python.org/" title="Python"><img src="https://img.shields.io/badge/Scripting-Python-blue?logo=python&amp;logoColor=white" alt="Python"></a>
-      <a href="https://www.shellscript.sh/" title="Bash"><img src="https://img.shields.io/badge/Scripting-Bash-blue?logo=gnu&amp;logoColor=white" alt="Bash"></a>
-      <a href="https://prometheus.io/" title="Prometheus"><img src="https://img.shields.io/badge/Observability-Prometheus-blue?logo=prometheus&amp;logoColor=white" alt="Prometheus"></a>
-      <a href="https://grafana.com/" title="Grafana"><img src="https://img.shields.io/badge/Observability-Grafana-blue?logo=grafana&amp;logoColor=white" alt="Grafana"></a>
+      <a href="https://www.linux.org/" title="Linux"><img src="assets/icons/linux.svg" alt="Linux"><span>Linux</span></a>
+      <a href="https://www.docker.com/" title="Docker"><img src="assets/icons/docker.svg" alt="Docker"><span>Docker</span></a>
+      <a href="https://kubernetes.io/" title="Kubernetes"><img src="assets/icons/kubernetes.svg" alt="Kubernetes"><span>Kubernetes</span></a>
+      <a href="https://aws.amazon.com/" title="AWS"><img src="assets/icons/amazon-web-services.svg" alt="AWS"><span>AWS</span></a>
+      <a href="https://azure.microsoft.com/" title="Azure"><img src="assets/icons/azure.svg" alt="Azure"><span>Azure</span></a>
+      <a href="https://www.terraform.io/" title="Terraform"><img src="assets/icons/terraform.svg" alt="Terraform"><span>Terraform</span></a>
+      <a href="https://www.ansible.com/" title="Ansible"><img src="assets/icons/ansible.svg" alt="Ansible"><span>Ansible</span></a>
+      <a href="https://www.gitlab.com/" title="GitLab CI"><img src="assets/icons/gitlab.svg" alt="GitLab CI"><span>GitLab CI</span></a>
+      <a href="https://www.python.org/" title="Python"><img src="assets/icons/python.svg" alt="Python"><span>Python</span></a>
+      <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="assets/icons/gnu-bash.svg" alt="Bash"><span>Bash</span></a>
+      <a href="https://prometheus.io/" title="Prometheus"><img src="assets/icons/prometheus.svg" alt="Prometheus"><span>Prometheus</span></a>
+      <a href="https://grafana.com/" title="Grafana"><img src="assets/icons/grafana.svg" alt="Grafana"><span>Grafana</span></a>
     </div>
   </header>
 
@@ -196,16 +208,15 @@
   <section class="about">
     <h2>About</h2>
     <p>
-      I am Renato. I have lived in Brazil, Timor-Leste, Portugal and now the Netherlands — four countries,
-      one family, and no plans for a fifth move. The Netherlands is where we put down roots.
+      I am Renato. I have lived in Brazil, Timor-Leste, Portugal and the Netherlands. I like it here.
     </p>
     <p>
-      Outside work I am a husband and father. Coffee is serious business, RPG tables are where I disappear on
-      weekends, and I have a soft spot for games, sci-fi and fantasy books. I also write occasionally on my blog.
+      Outside work I am a husband and father. Coffee is a hobby I take too seriously. On weekends I disappear at
+      an RPG table, and I have a soft spot for games, sci-fi and fantasy books. I write sometimes on my blog.
     </p>
     <p>
-      Work-wise, I build and run platforms: Azure and AWS, Kubernetes (vanilla, AKS, EKS, OpenShift), Terraform,
-      and the security/compliance layer around them. I like reliable systems and calm incident rooms.
+      At work I build and run platforms: Azure and AWS, Kubernetes (vanilla, AKS, EKS, OpenShift), Terraform,
+      and the security layer around them. I like boring deployments and short incident calls.
     </p>
     <p class="signals">since 2009 · 17+ years · 4 countries · based in NL</p>
   </section>
