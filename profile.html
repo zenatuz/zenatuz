@@ -144,7 +144,10 @@
     var buttons = [].slice.call(document.querySelectorAll('.lang button[data-lang]'));
     var stored = null;
     try { stored = localStorage.getItem('zenatuz-profile-lang'); } catch (e) {}
-    if (stored !== 'pt') stored = 'en';
+    if (stored !== 'pt' && stored !== 'en') {
+      var prefs = (navigator.languages || [navigator.language || '']).map(function (l) { return String(l).toLowerCase(); });
+      stored = prefs.some(function (l) { return l.indexOf('pt') === 0; }) ? 'pt' : 'en';
+    }
     nodes.forEach(function (el) { el._en = el.innerHTML; });
     function setLang(lang) {
       nodes.forEach(function (el) {
