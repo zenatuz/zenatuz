@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/avatar.webp" alt="Renato Batista" width="140" />
+<img src="assets/profile-theme-header.svg" alt="Renato Batista - Cloud and DevOps Engineer" width="960" />
+
+<img src="assets/avatar.webp" alt="Renato Batista" width="96" />
 
 # 👋 Hey, I'm Renato
 
@@ -75,4 +77,6 @@ Posts I write once in a while, most of them in Portuguese.
 - [Usando um notebook antigo como segundo monitor no Windows](https://renatobatista.com.br/blog/monitor-sem-fio)
 <!-- BLOG-POST-LIST:END -->
 
-Coffee-fueled, AI-assisted · 2026
+<div align="center">
+<img src="assets/profile-theme-footer.svg" alt="Coffee-fueled, AI-assisted, 2026" width="960" />
+</div>
