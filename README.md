@@ -1,79 +1,181 @@
-# Hi there 👋
+<div align="center">
 
-<!--
-**zenatuz/zenatuz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[🇬🇧 English](#english) · [🇧🇷 Português](#portugues)
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a name="english"></a>
 
-<!-- ![renato_batista_350.png](renato_batista_350.png) -->
+<div align="center">
 
-<!-- ![Github stats](https://github-readme-stats.vercel.app/api?username=zenatuz&theme=chartreuse-dark&show_icons=true&count_private=true) -->
+<img src="assets/profile-theme-header.svg" alt="Renato Batista - Cloud and DevOps Engineer" width="960" />
 
-<!-- ![Top Languages Card](https://github-readme-stats.vercel.app/api/top-langs/?username=zenatuz&theme=chartreuse-dark) -->
+<img src="assets/avatar.webp" alt="Renato Batista" width="96" />
 
-[![OS - Linux](https://img.shields.io/badge/OS-Linux-blue?logo=linux)](https://en.wikipedia.org/wiki/Linux)
-[![Containers - Docker](https://img.shields.io/badge/Containers-Docker-blue?logo=docker)](https://www.docker.com/)
-[![Orchestrator - Kubernetes](https://img.shields.io/badge/Orchestrator-Kubernetes-blue?logo=kubernetes)](https://kubernetes.io/)
-[![Cloud Provider - AWS](https://img.shields.io/badge/Cloud_Provider-AWS-blue?logo=azure)](https://aws.amazon.com/)
-[![Cloud Provider - Azure](https://img.shields.io/badge/Cloud_Provider-Azure-blue?logo=azure)](https://azure.com/)
-[![CI-CD - Gitlab](https://img.shields.io/badge/CI/CD-Gitlab-informational?style=flat-square-square&logo=gitlab)](https://about.gitlab.com/)
-[![IAC - Ansible](https://img.shields.io/badge/Automation-Ansible-informational?style=flat-square-square&logo=ansible)](https://www.ansible.com/)
-[![IAC - Terraform](https://img.shields.io/badge/Automation-Terraform-informational?style=flat-square-square&logo=terraform)](https://www.terraform.io/)
-[![Scripting - Bash](https://img.shields.io/badge/Scripting-Bash-blue?logo=shell)](https://www.shellscript.sh/)
-[![Scripting - Python](https://img.shields.io/badge/Scripting-Python-blue?logo=python)](https://www.python.org/)
-[![Steam - zenatuz](https://img.shields.io/badge/Steam-zenatuz-blue?logo=steam)](https://steamcommunity.com/id/zenatuz/)
-[![Personal Site - Blog](https://img.shields.io/badge/Personal_Site-Blog-blue?logo=jekyll)](https://renatobatista.com.br)
+# 👋 Hey, I'm Renato
 
-## About me
+**Cloud & DevOps Engineer**
 
-Hello there, my name is **Renato Batista**, I work with IT infrastructure since 2009. I have worked in government, TV, industry, commerce, and more recently Fintech, both in Brazil and abroad.
+Brazilian Cloud & DevOps Engineer living in the Netherlands. Husband, father, Christian, and a heavy user of good coffee.
 
-In 2014 I went to Asia to work for the government of Timor-Leste on a United Nations mission. At the same time, this opportunity allowed me to improve my English and discover my passion for traveling.
+[LinkedIn](https://linkedin.com/in/zenatuz) · [Blog](https://renatobatista.com.br)
 
-In **2017**, I returned to Brazil and focused on working with DevOps, spreading a culture for teams with different skills, teaching and implementing best practices, and testing new technologies and forms of digital optimization.
+</div>
 
-In **2021**, decided to move with my family to Portugal.
+I build cloud platforms, automate infrastructure, and spend my late nights tweaking my homelab. After living in Brazil, Timor-Leste, and Portugal, I finally dropped anchor in the Netherlands. No plans for a fifth move (packing boxes is worse than migrating legacy monoliths, and far more expensive).
 
-In **2024**, we moved to *The Nethelands*.
+Former tabletop RPG player, sci-fi fan, and a firm believer in boring deployments and short incident calls. Nowadays, my campaigns mostly involve debugging YAML. Not necessarily in that order.
 
-### A little more
+## 🛠️ What I Do
 
-I am a lover of technology, coffee and role-playing games. Curious and willing to take on any challenge. As for hobbies, video games and games in general have a reserved place; science fiction and fantasy books, movies and series are my favorite genres.
+- **☁️ Cloud & Platforms:** Azure, AWS, and Kubernetes (AKS, EKS, vanilla, on-premises). Upgrades, autoscaling, ingress, RBAC, and keeping clusters healthy without drama.
+- **🧱 IaC & Delivery:** Terraform, Packer, Ansible, Azure DevOps, and GitLab CI. Infrastructure as code and pipelines that actually stay green.
+- **🔒 Security & Ops:** CAF landing zones, ISO 27001, DORA, and security tools (Aikido, CrowdStrike, Trivy, Semgrep, Checkov, Gitleaks, etc.). Migrations, observability, and blameless post-mortems.
+- **🏠 Homelab & Tinkering:** Proxmox cluster, automated media stack (Jellyfin, *arr stack, etc.), local AI agents, and ESP32 experiments. Mostly when everyone is asleep.
 
-### What am I learning?
+## 🧰 Tech Stack
 
-I am currently learning more about Terraform, AWS, Kubernetes, microservices, and related topics.
+<table>
+  <tr>
+    <td align="center"><img src="assets/icons/linux.svg" width="32" /><br />Linux</td>
+    <td align="center"><img src="assets/icons/kubernetes.svg" width="32" /><br />Kubernetes</td>
+    <td align="center"><img src="assets/icons/proxmox.svg" width="32" /><br />Proxmox</td>
+    <td align="center"><img src="assets/icons/helm.svg" width="32" /><br />Helm</td>
+    <td align="center"><img src="assets/icons/docker.svg" width="32" /><br />Docker</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icons/terraform.svg" width="32" /><br />Terraform</td>
+    <td align="center"><img src="assets/icons/azure.svg" width="32" /><br />Azure</td>
+    <td align="center"><img src="assets/icons/amazon-web-services.svg" width="32" /><br />AWS</td>
+    <td align="center"><img src="assets/icons/ansible.svg" width="32" /><br />Ansible</td>
+    <td align="center"><img src="assets/icons/azure-devops.svg" width="32" /><br />Azure DevOps</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icons/gitlab.svg" width="32" /><br />GitLab CI</td>
+    <td align="center"><img src="assets/icons/python.svg" width="32" /><br />Python</td>
+    <td align="center"><img src="assets/icons/zsh.svg" width="32" /><br />Zsh</td>
+    <td align="center"><img src="assets/icons/starship.svg" width="32" /><br />Starship</td>
+    <td align="center"><img src="assets/icons/prometheus.svg" width="32" /><br />Prometheus</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icons/grafana.svg" width="32" /><br />Grafana</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+</table>
+
+## 🌐 Elsewhere
+
+- [Blog](https://renatobatista.com.br) (updated once or twice a year, right on schedule 😜)
+- [LinkedIn](https://linkedin.com/in/zenatuz)
 
 ## Blog posts
 
 [![Latest blog post workflow](https://github.com/zenatuz/zenatuz/actions/workflows/blog-post-workflow.yml/badge.svg?branch=master)](https://github.com/zenatuz/zenatuz/actions/workflows/blog-post-workflow.yml)
 
-Those are some of the blog posts that I write once in a while, most of them are in Portuguese.
+Posts I write once in a while, most of them in Portuguese.
 
 <!-- BLOG-POST-LIST:START -->
-- [TIL 03 - How to use conditional &amp;amp; loop in terraform](https://renatobatista.com.br/til/03)
+- [TIL 03 - How to use conditional &amp; loop in terraform](https://renatobatista.com.br/til/03)
 - [TIL 02 - How to use AWS SSO profiles correctly](https://renatobatista.com.br/til/02)
 - [How clone multiple repositories from any Gitlab server](https://renatobatista.com.br/blog/gitlab-clone-repos)
 - [TIL 01 - How to filter in Jekyll](https://renatobatista.com.br/til/01)
 - [Usando um notebook antigo como segundo monitor no Windows](https://renatobatista.com.br/blog/monitor-sem-fio)
 <!-- BLOG-POST-LIST:END -->
 
-## Contact me
+<div align="center">
+<img src="assets/profile-theme-footer.svg" alt="Coffee-fueled, AI-assisted, 2026" width="960" />
+</div>
 
-To get to know my professional side, follow my profile on [Linkedin](https://linkedin.com/in/zenatuz), where you will find all the details.
+---
 
-If you want to see something personal, follow me on [Instagram](https://instagram.com/zenatuz).
+<a name="portugues"></a>
 
-Every now and then I write (mostly in Portuguese) some articles on my blog, [renatobatista.com.br](https://renatobatista.com.br).
+<div align="center">
 
-I hope we will keep in touch. 😉
+<img src="assets/profile-theme-header.svg" alt="Renato Batista - Cloud e DevOps Engineer" width="960" />
+
+<img src="assets/avatar.webp" alt="Renato Batista" width="96" />
+
+# 👋 Olá, eu sou o Renato
+
+**Cloud & DevOps Engineer**
+
+Engenheiro de Cloud & DevOps brasileiro morando na Holanda. Marido, pai, cristão e usuário voraz de café bom.
+
+[LinkedIn](https://linkedin.com/in/zenatuz) · [Blog](https://renatobatista.com.br)
+
+</div>
+
+Construo plataformas em nuvem, automatizo infraestrutura e passo as noites mexendo no meu homelab. Depois de morar no Brasil, em Timor-Leste e em Portugal, finalmente ancorei na Holanda. Sem planos de uma quinta mudança (embalar caixa é pior que migrar monólito legado, e muito mais caro).
+
+Antigo jogador de RPG de mesa, fã de ficção científica e defensor ferrenho de deploys chatos e incidentes curtos. Hoje, minhas campanhas costumam virar depuração de YAML. Não necessariamente nessa ordem.
+
+## 🛠️ O que eu faço
+
+- **☁️ Cloud & Platforms:** Azure, AWS e Kubernetes (AKS, EKS, vanilla, on-premises). Upgrades, autoscaling, ingress, RBAC e clusters saudáveis sem drama.
+- **🧱 IaC & Delivery:** Terraform, Packer, Ansible, Azure DevOps e GitLab CI. Infraestrutura como código e pipelines que realmente ficam verdes.
+- **🔒 Security & Ops:** CAF landing zones, ISO 27001, DORA e ferramentas de segurança (Aikido, CrowdStrike, Trivy, Semgrep, Checkov, Gitleaks, etc.). Migrações, observabilidade e post-mortems sem caça às bruxas.
+- **🏠 Homelab & Tinkering:** cluster Proxmox, stack de mídia automatizada (Jellyfin, stack *arr, etc.), agentes de IA locais e experimentos com ESP32. Quase sempre quando todo mundo está dormindo.
+
+## 🧰 Stack tecnológica
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/icons/linux.svg" width="32" /><br />Linux</td>
+    <td align="center"><img src="assets/icons/kubernetes.svg" width="32" /><br />Kubernetes</td>
+    <td align="center"><img src="assets/icons/proxmox.svg" width="32" /><br />Proxmox</td>
+    <td align="center"><img src="assets/icons/helm.svg" width="32" /><br />Helm</td>
+    <td align="center"><img src="assets/icons/docker.svg" width="32" /><br />Docker</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icons/terraform.svg" width="32" /><br />Terraform</td>
+    <td align="center"><img src="assets/icons/azure.svg" width="32" /><br />Azure</td>
+    <td align="center"><img src="assets/icons/amazon-web-services.svg" width="32" /><br />AWS</td>
+    <td align="center"><img src="assets/icons/ansible.svg" width="32" /><br />Ansible</td>
+    <td align="center"><img src="assets/icons/azure-devops.svg" width="32" /><br />Azure DevOps</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icons/gitlab.svg" width="32" /><br />GitLab CI</td>
+    <td align="center"><img src="assets/icons/python.svg" width="32" /><br />Python</td>
+    <td align="center"><img src="assets/icons/zsh.svg" width="32" /><br />Zsh</td>
+    <td align="center"><img src="assets/icons/starship.svg" width="32" /><br />Starship</td>
+    <td align="center"><img src="assets/icons/prometheus.svg" width="32" /><br />Prometheus</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/icons/grafana.svg" width="32" /><br />Grafana</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+</table>
+
+## 🌐 Onde mais
+
+- [Blog](https://renatobatista.com.br) (atualizado uma ou duas vezes por ano, direto no calendário 😜)
+- [LinkedIn](https://linkedin.com/in/zenatuz)
+
+## Posts do blog
+
+[![Latest blog post workflow](https://github.com/zenatuz/zenatuz/actions/workflows/blog-post-workflow.yml/badge.svg?branch=master)](https://github.com/zenatuz/zenatuz/actions/workflows/blog-post-workflow.yml)
+
+Posts que escrevo de vez em quando, a maioria em português.
+
+- [TIL 03 - How to use conditional &amp; loop in terraform](https://renatobatista.com.br/til/03)
+- [TIL 02 - How to use AWS SSO profiles correctly](https://renatobatista.com.br/til/02)
+- [How clone multiple repositories from any Gitlab server](https://renatobatista.com.br/blog/gitlab-clone-repos)
+- [TIL 01 - How to filter in Jekyll](https://renatobatista.com.br/til/01)
+- [Usando um notebook antigo como segundo monitor no Windows](https://renatobatista.com.br/blog/monitor-sem-fio)
+
+<div align="center">
+<img src="assets/profile-theme-footer.svg" alt="Coffee-fueled, AI-assisted, 2026" width="960" />
+</div>
+
+<div align="center">
+
+[🇬🇧 English](#english) · [🇧🇷 Português](#portugues)
+
+</div>
